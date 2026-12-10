@@ -22,8 +22,8 @@ Quantitative technology outsourcing for individual investors, small funds, and r
 
 The following case studies come from our own research projects. Data and results can be reproduced live during engagement:
 
-- **TSMOM vs. cross-sectional momentum in Chinese commodity futures**: time-series momentum beat cross-sectional momentum, with net Sharpe of **0.91** (3-month lookback) and **0.98** (12-month), net of cost assumptions. Known limitation — continuous contracts without roll adjustment — is disclosed in the report. See [portfolio/case-tsmom.md](portfolio/case-tsmom.md).
-- **Dual Thrust full-universe retest**: a full-universe scan located positive expectancy in a narrow coal-led segment only — evidence against treating the strategy as universally valid. See [portfolio/case-dual-thrust.md](portfolio/case-dual-thrust.md).
+- **TSMOM vs. cross-sectional momentum in Chinese commodity futures**: time-series momentum beat cross-sectional momentum, with net Sharpe of **0.91** (3-month lookback) and **0.98** (12-month), net of cost assumptions. Known limitation — continuous contracts without roll adjustment — is disclosed in the report. See [portfolio/case-tsmom.en.md](portfolio/case-tsmom.en.md).
+- **Dual Thrust full-universe retest**: a full-universe scan located positive expectancy in a narrow coal-led segment only — evidence against treating the strategy as universally valid. See [portfolio/case-dual-thrust.en.md](portfolio/case-dual-thrust.en.md).
 - **Vectorized full-market screening**: A-share daily data as wide tables, technical formulas rewritten as pandas vectorized equivalents, shipped only after randomized parity checks and zero-difference diffs across the entire market — two orders of magnitude faster than per-symbol loops.
 
 ## Engagement Process

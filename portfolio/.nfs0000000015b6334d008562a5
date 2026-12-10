@@ -1,5 +1,7 @@
 # 案例：Dual Thrust 期货策略全品种重测
 
+[English](case-dual-thrust.en.md) | [中文](case-dual-thrust.md)
+
 ## 背景
 
 Dual Thrust 是经典的开盘区间突破策略，网上实现很多，但多数只给参数不给验证。本案例演示「先全品种扫描、再定位适用域」的重测方法。

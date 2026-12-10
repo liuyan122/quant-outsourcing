@@ -1,5 +1,7 @@
 # 案例：商品期货 TSMOM 与截面动量对比
 
+[English](case-tsmom.en.md) | [中文](case-tsmom.md)
+
 ## 背景
 
 委托方（自有研究）希望验证：商品期货市场上，时间序列动量（TSMOM）与截面动量（Cross-Sectional Momentum）哪个更值得作为策略骨架。
