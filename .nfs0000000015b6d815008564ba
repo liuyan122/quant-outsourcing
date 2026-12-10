@@ -4,7 +4,7 @@
 
 Quantitative technology outsourcing for individual investors, small funds, and research teams: **data pipelines, backtesting engineering, market-wide screening, and monitoring automation**. We build engineering tools and research assets — not investment advice.
 
-> This repository showcases our capabilities. Engagement process, delivery boundaries, and disclaimers are in [docs/](docs/).
+> This repository showcases our capabilities. Engagement process, delivery boundaries, and disclaimers are in [docs/](docs/). Detailed pricing: [Pricing Guide](docs/pricing.en.md).
 
 ## Services
 
