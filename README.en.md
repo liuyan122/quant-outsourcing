@@ -30,7 +30,7 @@ The following case studies come from our own research projects. Data and results
 
 1. Scoping call → sign the [Statement of Work](docs/statement-of-work.en.md) (deliverables, boundaries, payment milestones)
 2. 30% deposit → development
-3. Full delivery + [Disclaimer](docs/免责声明模板.md) → acceptance review
+3. Full delivery + [Disclaimer](docs/disclaimer.en.md) → acceptance review
 4. Final 20% due within 7 days of acceptance
 
 ## Ground Rules
