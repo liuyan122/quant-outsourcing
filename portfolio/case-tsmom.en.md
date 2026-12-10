@@ -22,6 +22,8 @@ The commissioning party (in-house research) wanted to test: in the commodity fut
 
 **Conclusion**: TSMOM clearly outperforms cross-sectional momentum and serves as the base framework for subsequent strategy research.
 
+![TSMOM vs. cross-sectional momentum performance](case-tsmom.png)
+
 ## Known Limitations (Fully Disclosed)
 
 - Continuous main contracts without roll adjustment — long-horizon backtests carry roll bias
